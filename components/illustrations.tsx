@@ -115,14 +115,13 @@ export function HeroDashboard() {
                   <span className="text-[10px] font-bold text-navy">Request Trend</span>
                   <span className="text-[8px] font-medium text-muted">Weekly</span>
                 </div>
-                <div className="mt-2 flex h-20 items-end gap-[6px]">
+                <div className="mt-2 flex h-20 gap-[6px]">
                   {trendBars.map((b, i) => (
-                    <div key={i} className="flex flex-1 flex-col items-center gap-1">
-                      <div
-                        className={`w-full rounded-t-sm ${b.accent ? "bg-accent" : "bg-navy"}`}
-                        style={{ height: `${b.h}%` }}
-                      />
-                    </div>
+                    <div
+                      key={i}
+                      className={`flex-1 self-end rounded-t-sm ${b.accent ? "bg-accent" : "bg-navy"}`}
+                      style={{ height: `${b.h}%` }}
+                    />
                   ))}
                 </div>
                 <div className="mt-1 flex gap-[6px]">
